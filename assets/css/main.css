@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+/* repting */
+/* ************************* */
+.overlay {
+    background-color: rgb(2, 0, 39);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0.6;
+    top: 0;
+    left: 0;
+}
+.overla {
+    background-color: rgb(27, 27, 27);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0.7;
+    top: 0;
+    left: 0;}
+.zindex{
+    position: relative;
+    z-index: 1000;
+}
+.row{
+    width: 100%;
+}
+/* ************************* */
+/* head section? */
+/* ************************* */
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+}
+.active{
+
+border-bottom: 2px solid red;
+text-shadow:
+        1px 1px 2px red,
+        0 0 1em blue,
+        0 0 0.2em blue;
+}
+header li  :hover{
+border-bottom: 2px solid red;
+    text-shadow:
+        1px 1px 2px red,
+        0 0 1em honeydew,
+        0 0 0.2em white;
+}
+header .size{
+    width: 100%;
+    height: 64%;
+
+}
+/* ************************* */
+/* main? */
+/* ************************* */
+.color{
+    color: rgb(42, 42, 83);
+}
+.smt{
+    font-size: 15px;
+}
+.position{
+    position: absolute;
+    bottom: 0;
+
+    background-color: rgba(2, 0, 39, 0.418);
+    color: white;
+    font-size: 12px;
+
+    width: 100%;
+    left: 0%;
+}
+
+.a {
+    width: 20%;
+    background: url(../img/speakers/speaker-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+background-position: center center;
+position: relative;
+
+
+}
+.b{
+    width: 20%;
+    background: url(../img/speakers/speaker-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+}
+.c{
+    width: 20%;
+    background: url(../img/speakers/speaker-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+        background-position: center center;
+        position: relative;
+}
+.d{
+    width: 20%;
+    background: url(../img/speakers/speaker-4.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        position: relative;
+}
+.btn1
+{
+    width: 200px;
+}
+.mq{
+    height: 26%;
+}
+.p{
+ 
+        background: url(../img/venue-info-bg.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+       position: relative;
+}
+.q {
+
+    background: url(../img/venue-gallery/venue-gallery-8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+}
+.m{
+    font-size: 25px;
+} 
+.li ul {
+
+    list-style-type: none;
+    padding-left: 0;
+
+}
+
+.li li {
+    font-size: 14px;
+}
+.li li::before {
+    content: "";
+
+    display: inline-block;
+
+
+    width: 30px;
+    height: 30px;
+
+
+    background-image: url("../../images.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+    margin-right: 8px;
+
+    vertical-align: middle;
+
+}
+.li .lc::before {
+    content: "";
+
+    display: inline-block;
+
+
+    width: 30px;
+    height: 30px;
+
+
+    background-image: url("../../red-cross-icon-x-letter-grunge-style-wrong-vector-41244072.avif");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+    margin-right: 8px;
+
+    vertical-align: middle;
+
+}
+.active{
+    border: 3px solid red;
+
+}
+/* ************************* */
+/* qerry 
+*/
+@media (min-width:992px) {
+    
+.mq {
+        height: 25%;
+    }
+}
